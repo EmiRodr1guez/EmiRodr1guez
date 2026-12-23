@@ -63,8 +63,6 @@ One connected flow, from first message to signed record:
 | Project | What it is | Stack |
 |---|---|---|
 | [**Timely**](https://github.com/EmiRodr1guez/Timely) | A 10-line clock-in script that grew into a full-stack time-tracking app: users, punches and a cloud database. Built with [Ian Mendoza](https://github.com/demiurgets). | Java · JavaFX · AWS · MySQL |
-| [**Project name**](https://github.com/EmiRodr1guez/REPO) | One line on what it does and why you built it. | Stack |
-| [**Project name**](https://github.com/EmiRodr1guez/REPO) | One line on what it does and why you built it. | Stack |
 
 ---
 
